@@ -1,2 +1,3 @@
-# SalonBooking_irfan
-Aplikasi web pemesanan layanan salon kecantikan: pilih perawatan, tentukan jadwal, dan catat data pelanggan. Dibangun dengan HTML5, CSS responsif, JavaScript, jQuery, dan LocalStorage.
+# Lumière Salon - Aplikasi Pemesanan Layanan Salon
+Business Web Application Development. Teknologi: HTML5, CSS3, JavaScript, jQuery, LocalStorage.
+Halaman: index.html, layanan.html, booking.html, riwayat.html

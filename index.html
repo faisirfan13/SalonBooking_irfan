@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beranda | Lumière Salon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+<a class="logo" href="index.html">Lumière Salon</a>
+<button id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Navigasi utama"><ul>
+<li><a href="index.html" class="active" aria-current="page">Beranda</a></li>
+<li><a href="layanan.html">Layanan</a></li>
+<li><a href="booking.html">Pesan</a></li>
+<li><a href="riwayat.html">Data Pesanan</a></li>
+</ul></nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div><h1>Beauty Is Not Just a Look, It's a Cofidence </h1>
+<p>Pilih perawatan rambut, wajah, kuku, atau tubuh, tentukan jam kunjungan, dan datang saat giliran Anda.</p>
+<a class="btn" href="booking.html">Pesan sekarang</a> <a class="btn alt" href="layanan.html">Lihat layanan</a></div>
+<div class="hero-card" aria-hidden="true"><strong>Buka setiap hari</strong><span>09.00 – 18.00 WIB</span></div>
+</div></section>
+<section><div class="wrap">
+<h2>Layanan populer</h2><p class="sub">Tiga perawatan yang paling sering dipesan.</p>
+<div class="grid" id="popular"></div></div></section>
+<section><div class="wrap">
+<h2>Cara memesan</h2><p class="sub">Selesai dalam satu menit.</p>
+<ol class="steps"><li>Pilih satu atau lebih layanan.</li><li>Tentukan tanggal dan jam yang masih kosong.</li><li>Isi data diri, lalu simpan pesanan.</li></ol>
+</div></section>
+</main>
+<footer><p>&copy; <span id="year"></span> Lumière Salon. Aplikasi pemesanan layanan salon kecantikan.</p></footer>
+<script src="js/data.js"></script>
+<script>
+const box = document.getElementById("popular");
+for (const s of SERVICES.filter(x => [2,4,6].includes(x.id))) {
+  const a = document.createElement("article"); a.className = "card";
+  a.innerHTML = '<span class="tag"></span><h3></h3><p></p><p class="price"></p>';
+  a.children[0].textContent = s.kategori; a.children[1].textContent = s.nama;
+  a.children[2].textContent = s.desc; a.children[3].textContent = rupiah(s.harga);
+  box.appendChild(a);
+}
+</script>
+</body></html>
